@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/overseas-salary-mcp",
+  "description": "Global 2026 offshore salary benchmark estimates and hiring plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://overseassalary.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/overseas-salary-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://overseassalary.com/mcp"
+    }
+  ]
+}

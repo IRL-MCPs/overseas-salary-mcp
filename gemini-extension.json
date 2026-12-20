@@ -1,0 +1,14 @@
+{
+  "name": "overseas-salary",
+  "version": "1.0.0",
+  "description": "Compare 2026 offshore compensation benchmark estimates across the Philippines, Latin America, South Africa, and Eastern Europe for 18 AI-native roles, estimate team savings against US rates, and build structured multi-role hiring plans.",
+  "mcpServers": {
+    "overseas-salary": {
+      "type": "http",
+      "url": "https://overseassalary.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
